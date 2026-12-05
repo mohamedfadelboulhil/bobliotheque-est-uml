@@ -1243,6 +1243,202 @@
 							"templateParameterCompartment": {
 								"$ref": "AAAAAAGiR1ePS2CdOyc="
 							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "AAAAAAGiR78w12D6Kzg=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"model": {
+								"$ref": "AAAAAAGiR78w12D4F40="
+							},
+							"subViews": [
+								{
+									"_type": "UMLNameCompartmentView",
+									"_id": "AAAAAAGiR78w12D7s2c=",
+									"_parent": {
+										"$ref": "AAAAAAGiR78w12D6Kzg="
+									},
+									"model": {
+										"$ref": "AAAAAAGiR78w12D4F40="
+									},
+									"subViews": [
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiR78w12D8PoY=",
+											"_parent": {
+												"$ref": "AAAAAAGiR78w12D7s2c="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"height": 13
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiR78w12D9ic0=",
+											"_parent": {
+												"$ref": "AAAAAAGiR78w12D7s2c="
+											},
+											"font": "Arial;13;1",
+											"parentStyle": true,
+											"left": 181,
+											"top": 439,
+											"width": 83.0244140625,
+											"height": 13,
+											"text": "Reservation"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiR78w12D+++g=",
+											"_parent": {
+												"$ref": "AAAAAAGiR78w12D7s2c="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"width": 135.10986328125,
+											"height": 13,
+											"text": "(from BibliothequeEST)"
+										},
+										{
+											"_type": "LabelView",
+											"_id": "AAAAAAGiR78w2GD/VUU=",
+											"_parent": {
+												"$ref": "AAAAAAGiR78w12D7s2c="
+											},
+											"visible": false,
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"height": 13,
+											"horizontalAlignment": 1
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 176,
+									"top": 432,
+									"width": 93.0244140625,
+									"height": 25,
+									"stereotypeLabel": {
+										"$ref": "AAAAAAGiR78w12D8PoY="
+									},
+									"nameLabel": {
+										"$ref": "AAAAAAGiR78w12D9ic0="
+									},
+									"namespaceLabel": {
+										"$ref": "AAAAAAGiR78w12D+++g="
+									},
+									"propertyLabel": {
+										"$ref": "AAAAAAGiR78w2GD/VUU="
+									}
+								},
+								{
+									"_type": "UMLAttributeCompartmentView",
+									"_id": "AAAAAAGiR78w2GEAyE8=",
+									"_parent": {
+										"$ref": "AAAAAAGiR78w12D6Kzg="
+									},
+									"model": {
+										"$ref": "AAAAAAGiR78w12D4F40="
+									},
+									"subViews": [
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGiR8AofWEhIuQ=",
+											"_parent": {
+												"$ref": "AAAAAAGiR78w2GEAyE8="
+											},
+											"model": {
+												"$ref": "AAAAAAGiR8AocGEeKRI="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 181,
+											"top": 462,
+											"width": 83.0244140625,
+											"height": 13,
+											"text": "+dateEmprunt",
+											"horizontalAlignment": 0
+										}
+									],
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 176,
+									"top": 457,
+									"width": 93.0244140625,
+									"height": 23
+								},
+								{
+									"_type": "UMLOperationCompartmentView",
+									"_id": "AAAAAAGiR78w2GEB4qo=",
+									"_parent": {
+										"$ref": "AAAAAAGiR78w12D6Kzg="
+									},
+									"model": {
+										"$ref": "AAAAAAGiR78w12D4F40="
+									},
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"left": 176,
+									"top": 480,
+									"width": 93.0244140625,
+									"height": 10
+								},
+								{
+									"_type": "UMLReceptionCompartmentView",
+									"_id": "AAAAAAGiR78w2GEC7+g=",
+									"_parent": {
+										"$ref": "AAAAAAGiR78w12D6Kzg="
+									},
+									"model": {
+										"$ref": "AAAAAAGiR78w12D4F40="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"width": 10,
+									"height": 10
+								},
+								{
+									"_type": "UMLTemplateParameterCompartmentView",
+									"_id": "AAAAAAGiR78w2GEDhe0=",
+									"_parent": {
+										"$ref": "AAAAAAGiR78w12D6Kzg="
+									},
+									"model": {
+										"$ref": "AAAAAAGiR78w12D4F40="
+									},
+									"visible": false,
+									"font": "Arial;13;0",
+									"parentStyle": true,
+									"width": 10,
+									"height": 10
+								}
+							],
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"containerChangeable": true,
+							"left": 176,
+							"top": 432,
+							"width": 92.0244140625,
+							"height": 58,
+							"nameCompartment": {
+								"$ref": "AAAAAAGiR78w12D7s2c="
+							},
+							"attributeCompartment": {
+								"$ref": "AAAAAAGiR78w2GEAyE8="
+							},
+							"operationCompartment": {
+								"$ref": "AAAAAAGiR78w2GEB4qo="
+							},
+							"receptionCompartment": {
+								"$ref": "AAAAAAGiR78w2GEC7+g="
+							},
+							"templateParameterCompartment": {
+								"$ref": "AAAAAAGiR78w2GEDhe0="
+							}
 						}
 					]
 				},
@@ -1356,6 +1552,24 @@
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
 					"name": "Emprunt"
+				},
+				{
+					"_type": "UMLClass",
+					"_id": "AAAAAAGiR78w12D4F40=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Reservation",
+					"attributes": [
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGiR8AocGEeKRI=",
+							"_parent": {
+								"$ref": "AAAAAAGiR78w12D4F40="
+							},
+							"name": "dateEmprunt"
+						}
+					]
 				}
 			]
 		}
